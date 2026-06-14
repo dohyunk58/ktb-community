@@ -1,6 +1,9 @@
 package tobby.ktbcommunity.global.exception;
 
+import lombok.Getter;
+
 // 비즈니스 규칙 위반
+@Getter
 public class BusinessException extends RuntimeException {
 
     private final ErrorCode errorCode;
@@ -8,9 +11,5 @@ public class BusinessException extends RuntimeException {
     public BusinessException(ErrorCode errorCode) {
         super(errorCode.getMessage());
         this.errorCode = errorCode;
-    }
-
-    public ErrorCode getErrorCode() {
-        return errorCode;
     }
 }
