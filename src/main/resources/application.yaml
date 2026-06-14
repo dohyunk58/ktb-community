@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ktb-community
+
+  jackson:
+    property-naming-strategy: SNAKE_CASE # snake case로 변환을 해주지만, entity에는 명확하게 작성해둠
+
+  profiles:
+    active: dev # dev: H2 & create, prod: MySQL & validate
+
+server:
+  servlet:
+    context-path: /api/v1 # 공통 api path

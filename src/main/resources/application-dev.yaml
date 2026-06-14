@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: ${DB_URL_DEV}
+    username: ${DB_USERNAME_DEV}
+    password: ${DB_PASSWORD_DEV}
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop # 시작마다 DB 초기화 후 테이블 생성
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
